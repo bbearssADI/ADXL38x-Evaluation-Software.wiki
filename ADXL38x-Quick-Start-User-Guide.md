@@ -60,15 +60,20 @@ As described in the ADXL314 data sheet, a software reset command resets the ADXL
 
 ### Hardware Reset
 To perform a hardware reset of the ADXL38x, click the HARDWARE RESET button (see Figure below). This turns off power to the device. Power off can be observed by monitoring the power LED to the left of the HARDWARE RESET button. If the LED is off, power to the device is off. After power has been off for 5 sec, power is restored. It is important to note that a hardware reset will also return the part to standby mode. To read acceleration data from the part, it must be placed in one of the measurement modes (e.g. high performance, reduced bandwidth, etc.).
-![Figure 6.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage1.PNG)
 
+## Getting Acceleration Data
+![Figure 6.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage1.PNG)
+In order to stream acceleration data, enable the x-, y-, and z-axes by clicking the corresponding buttons in General Settings:
 <p align="center">
   <img width=50% height=50% src="https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage2.PNG">
 </p>
+Once this is done, put the part in High Performance mode by setting this in the Power drop down menu in General settings.
 <p align="center">
   <img width=50% height=50% src="https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage3.PNG">
 </p>
 
+Click Read Register Map to confirm that device is connected and responding. This will populate the device ID and serial number. It will also detect whether the ADXL380 or ADXL382 is connected.
 ![Figure 9.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage4_readregmap.PNG)
 
+Click Start Data Acquisition to start streaming acceleration data:
 ![Figure 10.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage5_datacapture.PNG)
