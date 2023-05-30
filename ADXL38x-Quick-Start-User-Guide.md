@@ -1,6 +1,6 @@
 Welcome to the ADXL38x-Evaluation-Software wiki!
 
-### ## FEATURES
+### FEATURES
 * Flexible inertial sensor evaluation platform
 * Controller board and interface board operate with interchangeable evaluation boards
 * Separates device under test (DUT) from controller for accurate environmental testing
