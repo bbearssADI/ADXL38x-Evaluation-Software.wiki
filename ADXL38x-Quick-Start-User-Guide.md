@@ -14,8 +14,7 @@ Welcome to the ADXL38x-Evaluation-Software wiki!
 
 This user guide describes the evaluation software that interfaces with the ADXL380 and ADXL382 accelerometers. For more information on performance details, see the ADXL380/ADXL382 datasheet. The EVAL-SDP-CB1Z is the system demonstration platform controller board from Analog Devices, Inc. The SDP-B is part of the Analog Devices system demonstration platform (SDP). SDP controller boards provide a means of communicating with the sensor from the PC. The EVAL-SDP-INTERZ is an SDP interface board. This board serves as an interposer between the SDP controller board and the evaluation board. The interface board is designed to be compatible with various Analog Devices inertial sensor evaluation boards. The EVAL-ADXL38x-1ZP is an evaluation board that is separate from the interface board to allow easier manipulation of the device for testing (rotating, shaking, vibration testing, shock testing, etc.). The evaluation board is connected to the interface board via a 10-pin cable connector. This user guide provides an overview of how to use the application software. The functionality of the software is described with examples provided where appropriate. Figure 1 shows the required hardware.
 
-![Figure 1.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/HardwareSetup.jpg)
-<img src="https://github.com/bbearssADI/Eval-Board-Images/blob/main/HardwareSetup.jpg" width=50% height=50%>
+<img src="https://github.com/bbearssADI/Eval-Board-Images/blob/main/HardwareSetup.jpg" align="center" width=50% height=50%></br>
 Figure 1: what is included in the kit? a) One EVAL-SDP-CB1Z, b) One EVAL-SDP-INTERZ board, c) One EVAL-ADXL380-1Z board, d) One Standard A to Mini B USB cable, e) Two 10-pin Harwin Datamate L-Tek cable to board connectors, f) One 10-pin Harwin Datamate L-Tek cable connector.
 
 ### SETTING UP THE EVALUATION SYSTEM
