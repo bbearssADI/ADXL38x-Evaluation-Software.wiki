@@ -45,3 +45,7 @@ Figure 4: Software Startup - Hardware Select.
 ![Figure 7.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage2.PNG)
 
 ![Figure 8.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage3.PNG)
+
+![Figure 9.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage4_readregmap.PNG)
+
+![Figure 10.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage5_datacapture.PNG)
