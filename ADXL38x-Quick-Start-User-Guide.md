@@ -55,7 +55,7 @@ On each tab, the Start Data Acquisition and Stop Data Acquisition buttons are th
 ### Memory Register Map
 Provides the ability to read the memory register or to take a snapshot of the current memory register values. Click the Read Register Map button for a snapshot of the current memory register values (see Figure below). This also updates the serial number and device ID.
 
-###Software Reset
+### Software Reset
 As described in the ADXL314 data sheet, a software reset command resets the ADXL38x and clears all user applied settings. This returns the part to its default configuration. For example, if the dynamic range was set to 16g (for the ADXL380), a software reset will change the range back to 4g (the default for the ADXL380). Click the SOFTWARE RESET button (see Figure below) to perform a software reset of the ADXL38x device. The software reset command can be issued at any time when the software is not busy performing another action. It is important to note that a software reset will also return the part to standby mode. To read acceleration data from the part, it must be placed in one of the measurement modes (e.g. high performance, reduced bandwidth, etc.).
 
 ### Hardware Reset
