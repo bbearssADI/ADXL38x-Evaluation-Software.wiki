@@ -27,10 +27,21 @@ To configure the hardware, follow these steps:
 4. Connect the Mini B USB cable to the SDP-B controller board and plug the opposite end of the USB cable into the PC. At this point, the set up should look like the one in Figure 3.
 5. Start the application software.
 
+![Figure 2.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/HardwareSetup2.jpg)
 Figure 2: Correctly Connected Controller Board and Interface Board: Underside of Controller Board (Left) to Top of Interface Board (Right).
 
+![Figure 3.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/HardwareSetup3.jpg)
 Figure 3: Fully Assembled Evaluation System.
 SOFTWARE STARTUP
 When the software first starts, it will ask the user to specify which interface board is being used. There are three revisions of this board (Rev 1, Rev 2, and Rev 4). The user can determine which board you are using by looking at the label in the lower right corner. It will say “SDP Interface Board” (which is Rev 1) or “SDP Interface Board Rev. 2” (which is Rev 2). The user can also look at the 6 digits identifier to determine which revision board you have. 301-522 is the Rev 1 board, 301-621 is the Rev 2 board.
+![Figure 4.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/InterfaceBoardSelect.png)
+Figure 4: Software Startup - Hardware Select.
 
 ### ADXL38x GRAPHICAL USER INTERFACE
+![Figure 5.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage.PNG)
+
+![Figure 6.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage1.PNG)
+
+![Figure 7.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage2.PNG)
+
+![Figure 8.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage3.PNG)
