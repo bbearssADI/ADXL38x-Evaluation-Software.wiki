@@ -20,7 +20,7 @@ This user guide describes the evaluation software that interfaces with the ADXL3
 Figure 1: what is included in the kit? a) One EVAL-SDP-CB1Z, b) One EVAL-SDP-INTERZ board, c) One EVAL-ADXL380-1Z board, d) One Standard A to Mini B USB cable, e) Two 10-pin Harwin Datamate L-Tek cable to board connectors, f) One 10-pin Harwin Datamate L-Tek cable connector.
 
 ## SETTING UP THE EVALUATION SYSTEM
-### QUICK START
+### Quick Start
 To configure the hardware, follow these steps:
 
 1. Install the application software provided (part of the component evaluation package).
@@ -61,7 +61,7 @@ As described in the ADXL314 data sheet, a software reset command resets the ADXL
 ### Hardware Reset
 To perform a hardware reset of the ADXL38x, click the HARDWARE RESET button (see Figure below). This turns off power to the device. Power off can be observed by monitoring the power LED to the left of the HARDWARE RESET button. If the LED is off, power to the device is off. After power has been off for 5 sec, power is restored. It is important to note that a hardware reset will also return the part to standby mode. To read acceleration data from the part, it must be placed in one of the measurement modes (e.g. high performance, reduced bandwidth, etc.).
 
-## Getting Acceleration Data
+## GETTING ACCELERATION DATA
 ![Figure 6.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage1.PNG)
 In order to stream acceleration data, enable the x-, y-, and z-axes by clicking the corresponding buttons in General Settings:
 <p align="center">
