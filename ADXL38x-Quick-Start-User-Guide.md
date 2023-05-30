@@ -77,3 +77,4 @@ Click Read Register Map to confirm that device is connected and responding. This
 
 Click Start Data Acquisition to start streaming acceleration data:
 ![Figure 10.](https://github.com/bbearssADI/Eval-Board-Images/blob/main/GUI_frontpage5_datacapture.PNG)
+Click Stop Data Acquisition to stop streaming acceleration data.
